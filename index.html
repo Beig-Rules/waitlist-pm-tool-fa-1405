@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لیست انتظار | پروژه‌یار</title>
+<meta name="description" content="ابزار مدیریت پروژه فارسی — به لیست انتظار بپیوندید">
+<style>
+:root { --bg:#0a0a0a; --fg:#f5f5f5; --muted:#888; --border:#222; }
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,sans-serif;background:var(--bg);color:var(--fg);line-height:1.75}
+.container{max-width:720px;margin:0 auto;padding:1.5rem}
+.hero{padding:6rem 0 3rem;text-align:center}
+.hero h2{font-size:2.6rem;font-weight:300}
+.btn{display:inline-block;border:1px solid #fff;padding:.9rem 2rem;text-decoration:none;color:#fff;margin-top:1rem}
+section{padding:2rem 0}
+footer{text-align:center;padding:2rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="container">
+<section class="hero">
+<h2>پروژه‌یار</h2>
+<p>ابزار مدیریت پروژه و وظیفه طراحی‌شده برای تیم‌های فارسی. ساده، سریع، بدون حواشی اضافه.</p>
+<form onsubmit="event.preventDefault();this.reset();alert('به لیست انتظار اضافه شدید. خبر لانچ را برای‌تان ارسال می‌کنیم.');">
+<input type="email" placeholder="ایمیل شما" required style="padding:.9rem;width:280px;background:#111;border:1px solid #333;color:#fff;margin-left:.5rem">
+<button class="btn" type="submit">عضویت در لیست انتظار</button>
+</form>
+</section>
+<section>
+<h3>چرا پروژه‌یار؟</h3>
+<ul>
+<li>واجه فارسی کامل و RTL</li>
+<li>قیمت‌گذاری به تومان</li>
+<li>مناسب تیم‌های ۵ تا ۵۰ نفره</li>
+<li>بدون وابستگی به سرور خارجی</li>
+</ul>
+</section>
+<footer>© ۱۴۰۵ پروژه‌یار — به زودی لانچ می‌شود</footer>
+</div>
+</body>
+</html>
